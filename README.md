@@ -10,6 +10,13 @@ Haro features a startup animation, randomized idle movements, sound reactive ani
 
 [![3D Printing Files](https://img.shields.io/badge/Download-3D_Printing_Files-blue?style=for-the-badge)](https://www.thingiverse.com/thing:7418849)
 
+## Project Resources
+
+- [3D Printing Files – Thingiverse](https://www.thingiverse.com/thing:7418849)
+- [Latest Firmware Release](https://github.com/Dadwithtowel/Gundam-Haro-Interactive-Robot/releases/latest)
+- Full Step-by-Step Instructables Guide – Coming Soon
+- Full YouTube Build Video – Coming Soon
+
 
 ## Features
 
