@@ -6,6 +6,11 @@ This project brings Haro to life using an ESP32 microcontroller, two micro servo
 
 Haro features a startup animation, randomized idle movements, sound reactive animations, and several personality routines.
 
+[![Download Firmware](https://img.shields.io/badge/Download-Haro_Firmware-brightgreen?style=for-the-badge&logo=arduino)](https://github.com/Dadwithtowel/Gundam-Haro-Interactive-Robot/releases/latest)
+
+[![3D Printing Files](https://img.shields.io/badge/Download-3D_Printing_Files-blue?style=for-the-badge)](https://www.thingiverse.com/thing:7418849)
+
+
 ## Features
 
 - ESP32 powered animation control
