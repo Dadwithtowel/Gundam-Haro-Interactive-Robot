@@ -52,11 +52,21 @@ Original Haro model: https://www.thingiverse.com/thing:6335808
 
 Full step-by-step assembly guide: [Add Instructables link]
 
-## Firmware
+## Firmware Download and Installation
 
-The ESP32 firmware controls the ear servos, LED eyes, microphone input, startup sequence, and idle animations.
+1. Download the repository using the green **Code** button and select **Download ZIP**.
+2. Extract the ZIP file.
+3. Open the `Gundam_HARO` folder.
+4. Open `Gundam_HARO.ino` using the Arduino IDE.
+5. Install the ESP32 board support and required libraries.
+6. Select your ESP32 development board and the appropriate COM port.
+7. Upload the sketch to your ESP32.
 
-Upload the Arduino sketch using the Arduino IDE with the required ESP32 board support and libraries.
+[Download the Haro Firmware](Gundam_HARO/Gundam_HARO.ino)
+
+[Download Arduino IDE](https://www.arduino.cc/en/software)
+
+The firmware controls Haro's startup sequence, ear movements, LED eyes, sound detection, and randomized personality animations.
 
 ## Credits
 
