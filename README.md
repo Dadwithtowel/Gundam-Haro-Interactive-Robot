@@ -76,4 +76,18 @@ PCB development supported by PCBWay.
 
 Inspired by Haro from the Gundam franchise. Gundam and Haro are the intellectual property of their respective owners.
 
-This is an unofficial fan-made project.
+## Licensing
+
+The original firmware provided in this repository is released
+under the MIT License.
+
+The 3D models are distributed separately through Thingiverse
+and remain subject to their respective Creative Commons
+licensing terms.
+
+- [Modified Haro 3D Models](https://www.thingiverse.com/thing:7418849)
+- [Original Haro 3D Model](https://www.thingiverse.com/thing:6335808)
+
+This is an unofficial, fan-made Gundam project and is not
+affiliated with or endorsed by the Gundam franchise owners.
+
