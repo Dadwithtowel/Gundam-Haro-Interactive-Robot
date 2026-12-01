@@ -1,23 +1,20 @@
-# Gundam-Haro-Interactive-Robot
-DIY interactive Gundam Haro robot powered by an ESP32 featuring servo controlled ears, sound reactive animations, LED eyes, and interchangeable 3D printed limbs.
-
 # Gundam Haro – Interactive ESP32 Robot
 
-A 3D-printed interactive Haro inspired by the Gundam universe!
+A 3D-printed interactive Haro inspired by the Gundam universe.
 
 This project brings Haro to life using an ESP32 microcontroller, two micro servos for animated ears, LED eyes, and an INMP441 microphone for sound detection.
 
-Haro features a startup animation, randomized idle movements, sound-reactive animations, and several personality routines.
+Haro features a startup animation, randomized idle movements, sound reactive animations, and several personality routines.
 
 ## Features
 
-- ESP32-powered animation control
+- ESP32 powered animation control
 - Two MG90S servos for independent ear movement
 - INMP441 microphone for sound detection
 - Two LED eyes with adjustable brightness
 - Randomized idle animations
 - Multiple ear movement routines
-- Interchangeable arms and legs using twist-lock connections
+- Interchangeable arms and legs using twist lock connections
 - Compact internal electronics
 
 ## Hardware
@@ -28,7 +25,7 @@ Haro features a startup animation, randomized idle movements, sound-reactive ani
 - 2 × warm white LEDs
 - External 5V servo power supply
 - 1000µF capacitor for servo power stabilization
-- 3D-printed Haro body and components
+- 3D printed Haro body and components
 
 ## ESP32 Pinout
 
