@@ -55,7 +55,27 @@ The Haro body is 3D printed, with removable arms and legs, articulated ears, and
 
 Original Haro model: https://www.thingiverse.com/thing:6335808
 
-Full step-by-step assembly guide: [Add Instructables link]
+Full step-by-step assembly guide: [Instructables link will be added still]
+
+## Software Requirements
+
+- Arduino IDE
+- ESP32 board support by Espressif Systems
+- ESP32Servo library
+
+### Installing the Required Libraries
+
+1. Open Arduino IDE.
+2. Open Boards Manager.
+3. Search for "esp32" and install the package by Espressif Systems.
+4. Open Library Manager.
+5. Search for "ESP32Servo" and install the library.
+6. Select ESP32 Dev Module as your board if using a generic ESP32-WROOM-32 development board.
+
+The I2S microphone driver (driver/i2s.h) is included with
+the ESP32 board package and does not require a separate
+library installation.
+
 
 ## Firmware Download and Installation
 
